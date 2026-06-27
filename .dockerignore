@@ -1,0 +1,10 @@
+target/
+.mvn/
+mvnw
+mvnw.cmd
+.git/
+.gitignore
+HELP.md
+README.md
+Dockerfile
+.dockerignore
